@@ -1,0 +1,5 @@
+# Prose is wrapped by hand, and Prettier would rewrite the plan and rules
+*.md
+pnpm-lock.yaml
+coverage
+dist
