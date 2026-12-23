@@ -374,7 +374,7 @@ One task is one pull request. Work from top to bottom, unless a task says otherw
 
 #### Phase 0: Foundations
 
-- [ ] **0.1 Workspace.** pnpm workspaces, base TypeScript config, lint, formatting, `CLAUDE.md`, `docs/` folders, pull request template, `.gitignore` for `.env*` files, `.env.example`, and a Gitleaks pre-commit hook.
+- [x] **0.1 Workspace.** pnpm workspaces, base TypeScript config, lint, formatting, `CLAUDE.md`, `docs/` folders, pull request template, `.gitignore` for `.env*` files, `.env.example`, and a Gitleaks pre-commit hook.
   *Done when:* lint and type checking run from the root, and committing a fake token is blocked.
 - [ ] **0.2 Shared package.** `packages/shared` with its build, Vitest and a `HealthResponse` schema.
   *Done when:* the schema is tested and can be imported from the built package.
