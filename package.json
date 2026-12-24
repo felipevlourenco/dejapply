@@ -8,6 +8,8 @@
   "packageManager": "pnpm@12.29.0",
   "scripts": {
     "prepare": "git config core.hooksPath .githooks || true",
+    "build": "pnpm -r --if-present run build",
+    "test": "pnpm -r --if-present run test",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "typecheck": "pnpm -r --if-present run typecheck"
