@@ -1,0 +1,24 @@
+{
+  "name": "@dejapply/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "check:dist": "node -e \"import('@dejapply/shared').then((s) => s.HealthResponse.parse({ status: 'ok' }))\"",
+    "test": "pnpm build && pnpm check:dist && vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
